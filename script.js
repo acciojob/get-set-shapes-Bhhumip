@@ -17,11 +17,11 @@ class Rectangle {
 }
 class Square extends Rectangle{
      constructor(side){
+		 super(side,side);
 		 this.side = side;
-		 const rectangle = new Rectangle(this.side,this.side);
 	 }
 
-	 getPerimeter(side){
+	 getPerimeter(){
 		 return 4 * this.side;
 	 }
    
