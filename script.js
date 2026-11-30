@@ -11,18 +11,18 @@ class Rectangle {
 		return this.height;
 	}
 
-	getArea(width,height){
+	getArea(){
 		return this.width*this.height;
 	}
 }
 class Square extends Rectangle{
      constructor(side){
 		 this.side = side;
-		 cosnt rectangle = new Rectangle(side,side);
+		 const rectangle = new Rectangle(this.side,this.side);
 	 }
 
 	 getPerimeter(side){
-		 return 4 * side;
+		 return 4 * this.side;
 	 }
    
       
