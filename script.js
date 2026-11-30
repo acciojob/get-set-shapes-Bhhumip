@@ -4,21 +4,21 @@ class Rectangle {
 		this.width = width;
 		this.height = height
 	}
-    get  getwidth(){
+    get  width(){
 		return this.width;
 	}
-	get getHeight(){
+	get height(){
 		return this.height;
 	}
 
 	getArea(width,height){
-		return width*height;
+		return this.width*this.height;
 	}
 }
 class Square extends Rectangle{
      constructor(side){
 		 this.side = side;
-		 Rectangle(side,side);
+		 cosnt rectangle = new Rectangle(side,side);
 	 }
 
 	 getPerimeter(side){
